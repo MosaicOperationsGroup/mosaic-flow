@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T11:44:58.411Z",
+  "generated_at": "2026-11-29T12:32:20.871Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 820,
+    "total": 821,
     "open": 15,
-    "pass": 775,
+    "pass": 776,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -15,10 +15,10 @@
       "T1": 81,
       "T2": 429,
       "T3": 128,
-      "T4": 170
+      "T4": 171
     },
-    "acs_met": 4858,
-    "acs_total": 5113
+    "acs_met": 4862,
+    "acs_total": 5117
   },
   "issues": {
     "open": 200,
@@ -89,7 +89,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "65f42ec50201ba52"
+      "content_hash": "817bb18bf9dd4dd9"
     },
     {
       "slug": "cover-module",
