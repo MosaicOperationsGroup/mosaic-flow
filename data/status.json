@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T23:08:19.713Z",
+  "generated_at": "2026-11-29T23:51:47.790Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
     "total": 825,
@@ -24,7 +24,7 @@
     "open": 200,
     "p0": 0,
     "p1": 1,
-    "p2": 15,
+    "p2": 16,
     "areas": [
       {
         "label": "Task management",
