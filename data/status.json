@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T15:56:58.468Z",
+  "generated_at": "2026-11-30T17:53:24.117Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 841,
+    "total": 842,
     "open": 15,
-    "pass": 796,
+    "pass": 797,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,18 +13,18 @@
     "by_tier": {
       "T0": 12,
       "T1": 83,
-      "T2": 445,
+      "T2": 446,
       "T3": 128,
       "T4": 173
     },
-    "acs_met": 4921,
-    "acs_total": 5194
+    "acs_met": 4924,
+    "acs_total": 5198
   },
   "issues": {
     "open": 200,
     "p0": 0,
     "p1": 1,
-    "p2": 17,
+    "p2": 15,
     "areas": [
       {
         "label": "Task management",
@@ -32,7 +32,7 @@
       },
       {
         "label": "Trust & safety",
-        "open": 11
+        "open": 10
       },
       {
         "label": "Product",
@@ -49,7 +49,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "74bf50bc1b3b56ac"
+      "content_hash": "99f2bc07166c0e90"
     },
     {
       "slug": "calendar",
