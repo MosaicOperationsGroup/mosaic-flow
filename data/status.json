@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T03:28:03.879Z",
+  "generated_at": "2026-11-30T04:14:31.529Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 829,
+    "total": 830,
     "open": 15,
-    "pass": 784,
+    "pass": 785,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,12 +13,12 @@
     "by_tier": {
       "T0": 12,
       "T1": 82,
-      "T2": 434,
+      "T2": 435,
       "T3": 128,
       "T4": 173
     },
-    "acs_met": 4890,
-    "acs_total": 5152
+    "acs_met": 4892,
+    "acs_total": 5155
   },
   "issues": {
     "open": 200,
