@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T11:56:11.048Z",
+  "generated_at": "2026-12-05T13:55:38.327Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 871,
+    "total": 872,
     "open": 15,
-    "pass": 826,
+    "pass": 827,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,18 +13,18 @@
     "by_tier": {
       "T0": 12,
       "T1": 85,
-      "T2": 471,
+      "T2": 472,
       "T3": 128,
       "T4": 175
     },
-    "acs_met": 5001,
-    "acs_total": 5308
+    "acs_met": 5003,
+    "acs_total": 5311
   },
   "issues": {
     "open": 200,
     "p0": 0,
     "p1": 1,
-    "p2": 17,
+    "p2": 18,
     "areas": [
       {
         "label": "Task management",
@@ -59,7 +59,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "f4cb89d1a22a9a6c"
+      "content_hash": "625e89caf7eeb1ac"
     },
     {
       "slug": "self-evaluation",
