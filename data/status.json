@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T11:28:01.306Z",
+  "generated_at": "2026-12-06T12:36:13.252Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 876,
+    "total": 877,
     "open": 15,
-    "pass": 831,
+    "pass": 832,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,12 +13,12 @@
     "by_tier": {
       "T0": 12,
       "T1": 85,
-      "T2": 475,
+      "T2": 476,
       "T3": 129,
       "T4": 175
     },
-    "acs_met": 5012,
-    "acs_total": 5323
+    "acs_met": 5014,
+    "acs_total": 5326
   },
   "issues": {
     "open": 200,
@@ -109,7 +109,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "9b917a6f291ab55c"
+      "content_hash": "f0d518dbecfb172a"
     },
     {
       "slug": "lesson-observations",
