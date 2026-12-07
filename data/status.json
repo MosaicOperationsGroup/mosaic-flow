@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T00:35:30.552Z",
+  "generated_at": "2026-12-07T03:09:51.278Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 882,
+    "total": 883,
     "open": 15,
-    "pass": 837,
+    "pass": 838,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,12 +13,12 @@
     "by_tier": {
       "T0": 12,
       "T1": 86,
-      "T2": 480,
+      "T2": 481,
       "T3": 129,
       "T4": 175
     },
-    "acs_met": 5031,
-    "acs_total": 5347
+    "acs_met": 5034,
+    "acs_total": 5350
   },
   "issues": {
     "open": 200,
@@ -129,7 +129,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "962c3b2a1c9d7135"
+      "content_hash": "67e4fa649f9604b0"
     },
     {
       "slug": "emar-calendar",
