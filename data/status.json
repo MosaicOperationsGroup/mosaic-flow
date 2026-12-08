@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T07:20:05.303Z",
+  "generated_at": "2026-12-08T19:03:40.500Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 886,
+    "total": 887,
     "open": 15,
-    "pass": 841,
+    "pass": 842,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,12 +13,12 @@
     "by_tier": {
       "T0": 12,
       "T1": 86,
-      "T2": 483,
+      "T2": 484,
       "T3": 129,
       "T4": 176
     },
-    "acs_met": 5042,
-    "acs_total": 5360
+    "acs_met": 5047,
+    "acs_total": 5367
   },
   "issues": {
     "open": 200,
@@ -49,7 +49,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "5b1eb9caa3f3442a"
+      "content_hash": "37609ab13a65c2f4"
     },
     {
       "slug": "calendar",
@@ -89,7 +89,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "0bd2d0cfe959a487"
+      "content_hash": "30b05755a446267a"
     },
     {
       "slug": "cover-module",
