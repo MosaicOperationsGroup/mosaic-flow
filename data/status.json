@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T05:16:07.830Z",
+  "generated_at": "2026-12-10T06:12:15.641Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 890,
+    "total": 891,
     "open": 15,
-    "pass": 845,
+    "pass": 846,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -13,18 +13,18 @@
     "by_tier": {
       "T0": 12,
       "T1": 86,
-      "T2": 486,
+      "T2": 487,
       "T3": 129,
       "T4": 177
     },
-    "acs_met": 5055,
-    "acs_total": 5377
+    "acs_met": 5057,
+    "acs_total": 5380
   },
   "issues": {
     "open": 200,
     "p0": 0,
     "p1": 1,
-    "p2": 17,
+    "p2": 18,
     "areas": [
       {
         "label": "Task management",
