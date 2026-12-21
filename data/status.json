@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T04:17:30.267Z",
+  "generated_at": "2026-12-21T17:58:42.330Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
-    "total": 928,
+    "total": 931,
     "open": 15,
-    "pass": 883,
+    "pass": 886,
     "self_closed_pending": 3,
     "concerns": 6,
     "fail": 1,
@@ -15,16 +15,16 @@
       "T1": 97,
       "T2": 505,
       "T3": 130,
-      "T4": 180
+      "T4": 183
     },
-    "acs_met": 5157,
-    "acs_total": 5509
+    "acs_met": 5168,
+    "acs_total": 5520
   },
   "issues": {
     "open": 200,
     "p0": 0,
     "p1": 1,
-    "p2": 17,
+    "p2": 18,
     "areas": [
       {
         "label": "Task management",
@@ -69,7 +69,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "045ad46ad71a3525"
+      "content_hash": "95c2d1380411fff8"
     },
     {
       "slug": "analytics",
@@ -89,7 +89,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "b999d84e430b2ea5"
+      "content_hash": "229063f2c8a25a7b"
     },
     {
       "slug": "cover-module",
