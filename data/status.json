@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T06:27:01.024Z",
+  "generated_at": "2026-12-22T17:54:21.619Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
     "total": 932,
@@ -139,7 +139,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "7282d7392448fa12"
+      "content_hash": "7114594520eac66a"
     }
   ]
 }
