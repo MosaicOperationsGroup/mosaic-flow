@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T23:50:13.753Z",
+  "generated_at": "2026-12-23T08:49:32.471Z",
   "source": "Curated snapshot from the private MosaicPlaybook repo. Allowlisted aggregate fields only - no titles, names, code, or evidence.",
   "gates": {
     "total": 932,
@@ -89,7 +89,7 @@
       "decisions": true,
       "adversarial_review": true,
       "test_oracle": true,
-      "content_hash": "229063f2c8a25a7b"
+      "content_hash": "47886630d1d08741"
     },
     {
       "slug": "cover-module",
